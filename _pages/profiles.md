@@ -24,16 +24,21 @@ profiles:
     image_circular: false
 
   - align: left
+    image: cobi_henry.jpg
+    content: about_cobi.md
+    image_circular: false
+
+  - align: right
     image: blair_guo.jpg
     content: about_blair.md
     image_circular: false
 
-  - align: right
+  - align: left
     image: lucia_kitsos.jpg
     content: about_lucia.md
     image_circular: false
 
-  - align: left
+  - align: right
     image: robert_sallash.jpg
     content: about_robbie.md
     image_circular: false
