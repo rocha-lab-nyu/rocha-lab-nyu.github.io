@@ -6,8 +6,9 @@ description:
 nav: true
 nav_order: 6
 
-hero_image: /assets/img/joinus_hero_arch.jpg
-hero_alt: The top of the Washington Square Arch lit up at night, Greenwich Village, New York City
+hero_image: /assets/img/africa1.jpg
+hero_alt: Sunset over the desert, with acacia trees and low hills silhouetted against an orange sky
+hero_position: center 70%
 ---
 
 The Rocha Lab is committed to building a supportive, inclusive, collaborative, and rigorous training environment. We are a small, new group at NYU Biology looking for curious, motivated people with diverse perspectives and backgrounds, at every career stage.

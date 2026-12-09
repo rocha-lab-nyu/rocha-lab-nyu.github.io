@@ -25,7 +25,9 @@ layout: default
       width: 100%;
       height: clamp(340px, 62vh, 660px);
       object-fit: cover;
-      object-position: center 42%;
+      /* Per-page framing: set hero_position in the front matter when the
+         subject of the photo does not sit in the default band. */
+      object-position: {{ page.hero_position | default: 'center 42%' }};
     }
     .page-hero__overlay {
       position: absolute;
