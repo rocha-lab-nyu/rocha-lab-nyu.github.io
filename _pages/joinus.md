@@ -10,7 +10,7 @@ hero_image: /assets/img/joinus_hero_arch.jpg
 hero_alt: The top of the Washington Square Arch lit up at night, Greenwich Village, New York City
 ---
 
-The Rocha Lab is committed to build a supportive, inclusive, and collaborative rigorous training environment. We are a small, new group at NYU Biology looking for curious, motivated people with diverse perspectives and backgrounds, at every career stage.
+The Rocha Lab is committed to building a supportive, inclusive, collaborative, and rigorous training environment. We are a small, new group at NYU Biology looking for curious, motivated people with diverse perspectives and backgrounds, at every career stage.
 
 We also have connections and ongoing collaborations with the American Museum of Natural History.
 
