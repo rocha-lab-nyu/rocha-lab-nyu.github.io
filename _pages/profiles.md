@@ -50,9 +50,11 @@ profiles:
     </div>
     <div class="alumnus">
       <div class="alumnus-name">Cynthia Valadon (Fall 2026)</div>
+      <div class="alumnus-now">Current position: Biology PhD student, ongoing rotations</div>
     </div>
     <div class="alumnus">
       <div class="alumnus-name">Abbie Patalinghug (Fall 2026)</div>
+      <div class="alumnus-now">Current position: Biology PhD student, ongoing rotations</div>
     </div>
   </div>
   <div class="alumni-group">
