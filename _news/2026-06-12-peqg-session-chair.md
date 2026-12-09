@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joana was a Session Chair at [PEQG 2026](https://genetics-gsa.org/peqg-2026/) in Asilomar, CA, chairing the Computational and Statistical Genetics and Complex Traits sessions, and presented the draft Pan-pangenome of humans, chimpanzees and bonobos in the Session Chairs keynote.
+Joana was a Session Chair at [PEQG 2026](https://genetics-gsa.org/peqg-2026/) in Asilomar, CA, chairing the Computational and Statistical Genetics and Complex Traits sessions, and presented her chimpanzee pangenomics work in the Chairs keynote session.
