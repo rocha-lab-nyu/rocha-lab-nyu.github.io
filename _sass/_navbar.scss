@@ -57,6 +57,22 @@
 
   .navbar-brand {
     color: var(--global-text-color);
+    display: inline-flex;
+    align-items: center;
+  }
+
+  // Lab fox mark sitting to the left of the site title.
+  .navbar-logo {
+    height: 1.8rem;
+    width: auto;
+    margin-right: 0.5rem;
+    flex-shrink: 0;
+
+    // The mark is tinted the light-theme olive, so lift it a little
+    // against the dark background.
+    html[data-theme="dark"] & {
+      filter: brightness(1.35) saturate(1.05);
+    }
   }
 
   .navbar-nav .nav-item .nav-link {
