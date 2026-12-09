@@ -24,7 +24,7 @@ We welcome postdocs with strong background in evolutionary ecology and genomics.
 
 ### Undergraduate, Master's students and Visiting Scholars
 
-We have limited spaces available for undergraduate students outside NYU CAS Biology for Fall and Spring semesters. Please email [Joana](mailto:joana.rocha@nyu.edu) with your CV and a short description of your research interests. Be respectful: don't use AI.
+We have limited spaces available for undergraduate students outside NYU CAS Biology for Fall and Spring semesters. Please email [Joana](mailto:joana.rocha@nyu.edu) with your CV and a short description of your research interests.
 
 <h2 class="lab-gallery-heading">Lab life gallery</h2>
 
@@ -55,11 +55,6 @@ We have limited spaces available for undergraduate students outside NYU CAS Biol
     border: 1px solid var(--global-divider-color);
     border-radius: 12px;
   }
-  .lab-gallery__title {
-    font-weight: 700;
-    color: var(--global-text-color);
-    margin-bottom: 0.6rem;
-  }
   .lab-gallery__media {
     display: block;
     width: auto;
@@ -74,7 +69,6 @@ We have limited spaces available for undergraduate students outside NYU CAS Biol
 
 <div class="lab-gallery">
   <figure class="lab-gallery__card">
-    <figcaption class="lab-gallery__title">Board games night</figcaption>
     <video
       class="lab-gallery__media"
       loop
@@ -88,9 +82,6 @@ We have limited spaces available for undergraduate students outside NYU CAS Biol
     </video>
   </figure>
   <figure class="lab-gallery__card">
-    <figcaption class="lab-gallery__title">
-      Kate and other members of NYU Biology made an amazing video at the department's retreat at the Museum of the Moving Image
-    </figcaption>
     <video
       class="lab-gallery__media"
       loop
@@ -104,9 +95,6 @@ We have limited spaces available for undergraduate students outside NYU CAS Biol
     </video>
   </figure>
   <figure class="lab-gallery__card">
-    <figcaption class="lab-gallery__title">
-      Hannah and other members of NYU Biology made an amazing video at the department's retreat at the Museum of the Moving Image
-    </figcaption>
     <video
       class="lab-gallery__media"
       loop
