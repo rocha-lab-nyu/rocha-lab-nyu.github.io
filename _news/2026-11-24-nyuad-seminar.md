@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joana gave a seminar in the Biology Seminar Series at NYU Abu Dhabi, hosted by the Division of Science on the Saadiyat campus.
+Joana gave a seminar in the Biology Seminar Series at NYU Abu Dhabi.
