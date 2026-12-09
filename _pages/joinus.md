@@ -12,8 +12,6 @@ hero_alt: The top of the Washington Square Arch lit up at night, Greenwich Villa
 
 The Rocha Lab is committed to building a supportive, inclusive, collaborative, and rigorous training environment. We are a small, new group at NYU Biology looking for curious, motivated people with diverse perspectives and backgrounds, at every career stage.
 
-We also have connections and ongoing collaborations with the American Museum of Natural History.
-
 ### Graduate Students
 
 NYU is always looking for students with passion for multi-disciplinary research to address fundamental questions in Biology. Interested students are encouraged to read the Graduate Student resources online and email [Joana](mailto:joana.rocha@nyu.edu) to discuss opportunities prior to applying to the [NYU Biology PhD program](https://as.nyu.edu/departments/biology/academics/phd/applying-to-the-phd-program.html). If you are already an NYU PhD student interested in rotating, reach out with a description of your research interests and CV.
