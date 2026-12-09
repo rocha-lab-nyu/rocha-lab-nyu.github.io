@@ -34,11 +34,6 @@ profiles:
     image_circular: false
 
   - align: left
-    image: lucia_kitsos.jpg
-    content: about_lucia.md
-    image_circular: false
-
-  - align: right
     image: robert_sallash.jpg
     content: about_robbie.md
     image_circular: false
@@ -69,6 +64,10 @@ profiles:
     <div class="alumnus">
       <div class="alumnus-name">Alexander Graber (Summer 2026)</div>
       <div class="alumnus-now">Current position: Undergraduate student, Biology major, Vassar College</div>
+    </div>
+    <div class="alumnus">
+      <div class="alumnus-name">Lucia Kitsos (Fall 2026)</div>
+      <div class="alumnus-now">Current position: Undergraduate student in Biology at Hamilton College</div>
     </div>
   </div>
 </div>
